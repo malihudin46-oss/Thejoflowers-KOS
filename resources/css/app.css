@@ -1,0 +1,157 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Custom Korean Floral Theme Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+/* Base styles */
+body {
+    font-family: 'Inter', 'Noto Sans KR', sans-serif;
+    background: linear-gradient(135deg, #ffffff 0%, #F3E8D3 100%);
+}
+
+/* Custom component styles */
+.korean-button {
+    @apply px-6 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105;
+}
+
+.korean-button-primary {
+    @apply korean-button bg-sky-blue hover:bg-sky-blue-dark text-white;
+}
+
+.korean-button-secondary {
+    @apply korean-button bg-coral-peach hover:bg-coral-peach-dark text-white;
+}
+
+.korean-button-outline {
+    @apply korean-button border-2 border-sky-blue text-sky-blue hover:bg-sky-blue hover:text-white;
+}
+
+/* Card styles with Korean aesthetic */
+.korean-card {
+    @apply bg-white rounded-2xl shadow-lg border border-cloud-blue overflow-hidden transition-all duration-300 hover:shadow-xl;
+}
+
+.korean-card-header {
+    @apply bg-gradient-korean p-6 text-soft-brown;
+}
+
+.korean-card-body {
+    @apply p-6;
+}
+
+/* Form inputs with Korean styling */
+.korean-input {
+    @apply w-full px-4 py-3 rounded-lg border border-cloud-blue focus:border-sky-blue focus:ring-2 focus:ring-sky-blue-light transition-all duration-300;
+}
+
+.korean-label {
+    @apply block text-sm font-medium text-soft-brown mb-2;
+}
+
+/* Navigation styling */
+.korean-nav {
+    @apply bg-white shadow-md sticky top-0 z-50;
+}
+
+.korean-nav-link {
+    @apply text-soft-brown hover:text-sky-blue transition-colors duration-300 font-medium;
+}
+
+.korean-nav-link-active {
+    @apply text-sky-blue font-semibold;
+}
+
+/* Product card styling */
+.product-card {
+    @apply korean-card hover:transform hover:scale-105;
+}
+
+.product-image {
+    @apply w-full h-48 object-cover bg-gradient-to-br from-cloud-blue to-sky-blue-light;
+}
+
+.product-price {
+    @apply text-xl font-bold text-soft-brown;
+}
+
+.product-title {
+    @apply text-lg font-semibold text-gray-800 mb-2;
+}
+
+/* Badge styles */
+.korean-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium;
+}
+
+.korean-badge-new {
+    @apply korean-badge bg-sunshine-yellow text-soft-brown;
+}
+
+.korean-badge-sale {
+    @apply korean-badge bg-coral-peach text-white;
+}
+
+.korean-badge-featured {
+    @apply korean-badge bg-pastel-green text-white;
+}
+
+/* Alert/Notification styles */
+.korean-alert {
+    @apply p-4 rounded-lg border-l-4 font-medium;
+}
+
+.korean-alert-success {
+    @apply korean-alert bg-pastel-green-light border-pastel-green text-green-800;
+}
+
+.korean-alert-error {
+    @apply korean-alert bg-coral-peach-light border-coral-peach text-red-800;
+}
+
+.korean-alert-info {
+    @apply korean-alert bg-sky-blue-light border-sky-blue text-blue-800;
+}
+
+/* Loading spinner */
+.korean-spinner {
+    @apply inline-block w-6 h-6 border-2 border-sky-blue border-t-transparent rounded-full animate-spin;
+}
+
+/* Flower decorative elements */
+.flower-border {
+    border-image: linear-gradient(45deg, #A7D8F0, #F6B6A5, #B7D8A8, #F7D74C) 1;
+}
+
+.korean-section {
+    @apply py-16 px-4;
+}
+
+.korean-container {
+    @apply max-w-7xl mx-auto;
+}
+
+/* Footer styling */
+.korean-footer {
+    @apply bg-soft-brown text-white py-12;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #A7D8F0;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8FC4E0;
+}
